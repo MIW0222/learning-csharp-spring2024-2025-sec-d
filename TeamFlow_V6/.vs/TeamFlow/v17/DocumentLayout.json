@@ -1,0 +1,229 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\TeamFlow V6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|f:\\teamflow v6\\teamflow\\assigntask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\assigntask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\assigntask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\assigntask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\dataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\taskcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\taskcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\taskcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\taskcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\taskdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\taskdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\taskdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\taskdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\postcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\postcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\postcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\postcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\browsegroup_view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\browsegroup_view.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\settingsview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\settingsview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|F:\\TeamFlow V6\\teamflow\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C8A3FF4D-92EC-4640-9EF9-686BB5B0FB91}|TeamFlow\\TeamFlow.csproj|solutionrelative:teamflow\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "assignTask.cs",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\assignTask.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\assignTask.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\assignTask.cs",
+              "RelativeToolTip": "TeamFlow\\assignTask.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwBMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T12:47:42.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "assignTask.cs [Design]",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\assignTask.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\assignTask.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\assignTask.cs [Design]",
+              "RelativeToolTip": "TeamFlow\\assignTask.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T12:47:40.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "taskCard.cs",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\taskCard.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\taskCard.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\taskCard.cs",
+              "RelativeToolTip": "TeamFlow\\taskCard.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswFEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T12:41:06.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "taskCard.cs [Design]",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\taskCard.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\taskCard.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\taskCard.cs [Design]",
+              "RelativeToolTip": "TeamFlow\\taskCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T12:41:03.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "register.cs",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\register.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\register.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\register.cs",
+              "RelativeToolTip": "TeamFlow\\register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:00:19.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataAccess.cs",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\DataAccess.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\DataAccess.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\DataAccess.cs",
+              "RelativeToolTip": "TeamFlow\\DataAccess.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwBkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T10:23:50.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "taskDetails.cs [Design]",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\taskDetails.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\taskDetails.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\taskDetails.cs [Design]",
+              "RelativeToolTip": "TeamFlow\\taskDetails.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T12:45:59.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "taskDetails.cs",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\taskDetails.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\taskDetails.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\taskDetails.cs",
+              "RelativeToolTip": "TeamFlow\\taskDetails.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T12:46:00.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PostCard.cs",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\PostCard.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\PostCard.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\PostCard.cs",
+              "RelativeToolTip": "TeamFlow\\PostCard.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAUwIkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:58:23.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PostCard.cs [Design]",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\PostCard.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\PostCard.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\PostCard.cs [Design]",
+              "RelativeToolTip": "TeamFlow\\PostCard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:58:06.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "browseGroup_View.cs",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\browseGroup_View.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\browseGroup_View.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\browseGroup_View.cs",
+              "RelativeToolTip": "TeamFlow\\browseGroup_View.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T11:56:48.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "settingsView.cs",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\settingsView.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\settingsView.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\settingsView.cs",
+              "RelativeToolTip": "TeamFlow\\settingsView.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T10:59:55.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "login.cs [Design]",
+              "DocumentMoniker": "F:\\TeamFlow V6\\TeamFlow\\login.cs",
+              "RelativeDocumentMoniker": "TeamFlow\\login.cs",
+              "ToolTip": "F:\\TeamFlow V6\\TeamFlow\\login.cs [Design]",
+              "RelativeToolTip": "TeamFlow\\login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-01T10:19:27.891Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
